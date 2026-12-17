@@ -1,6 +1,6 @@
 # MGU Scraper
 
-https://github.com/user-attachments/assets/7e53b2db-6ee8-41c2-adb3-5343a2f2375e
+https://github.com/user-attachments/assets/98f5e5f8-1c96-417e-8b4f-cfc2f2c8c4df
 
 MGU Scraper is a tool designed to simplify the process of extracting and analyzing student exam results from Mahatma Gandhi University (MGU).
 
